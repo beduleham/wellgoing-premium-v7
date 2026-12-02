@@ -41,3 +41,9 @@ Prompt: Use case: photorealistic-natural. Asset type: premium Korean care brand 
 ## User-selected AI Care Note image
 
 `ai-care-service-intro.webp` is the user-supplied image(20261202-175824).webp, copied byte-for-byte at its original 1696 × 916 resolution. It replaces the generated care scene on both homepages. Preserve the complete image and its embedded Korean text on every viewport; no crop, retouching or regeneration.
+
+## Brand approach: everyday walk
+
+`brand-daily-walk-1200.webp` and `brand-daily-walk-640.webp` replace the repeated hand photograph in the Korean and English brand approach section. Created with the built-in image generation tool. Conceptual editorial scene, not a photograph of actual customers.
+
+Prompt: Photorealistic natural documentary photograph of an older Korean woman and her adult daughter walking side by side in a bright neighborhood park, viewed from behind. Ivory and sage everyday clothes, relaxed asymmetric strides, neutral daylight, believable fabric and trees, restrained colors and subtle sensor grain. Square composition. No front-facing portraits, staged hand holding, dramatic rays, lens flare, exaggerated bokeh, text or logos.
