@@ -1,0 +1,47 @@
+/* WELLGOING Design System 1.0.0 — generated from tokens.json. */
+:root {
+  --wg-color-white: #ffffff;
+  --wg-color-ink: #1d1e28;
+  --wg-color-muted: #646b7d;
+  --wg-color-action: #20212b;
+  --wg-color-action-hover: #383948;
+  --wg-color-accent: #6a6cff;
+  --wg-color-accent-text: #5052ce;
+  --wg-color-focus: #777aff;
+  --wg-color-surface: #f7f8fa;
+  --wg-color-soft: #f0f0ff;
+  --wg-color-line: #e3e5eb;
+  --wg-color-success: #26724d;
+  --wg-color-error: #b33946;
+  --wg-color-warning: #805b13;
+  --wg-font: Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  --wg-text-sm: 0.875rem;
+  --wg-text-base: 1rem;
+  --wg-text-lg: 1.125rem;
+  --wg-text-lead: clamp(1.125rem, 1.6vw, 1.375rem);
+  --wg-text-h1: clamp(2.375rem, 4.6vw, 4.25rem);
+  --wg-text-h2: clamp(2rem, 3.4vw, 3.1875rem);
+  --wg-text-h3: clamp(1.375rem, 2vw, 1.75rem);
+  --wg-space-1: 0.25rem;
+  --wg-space-2: 0.5rem;
+  --wg-space-3: 0.75rem;
+  --wg-space-4: 1rem;
+  --wg-space-6: 1.5rem;
+  --wg-space-8: 2rem;
+  --wg-space-10: 2.5rem;
+  --wg-space-12: 3rem;
+  --wg-space-16: 4rem;
+  --wg-space-24: 6rem;
+  --wg-section-space: clamp(4.5rem, 8vw, 8rem);
+  --wg-content-width: 76rem;
+  --wg-gutter: clamp(1.25rem, 4.3vw, 4.5rem);
+  --wg-radius-sm: 0.75rem;
+  --wg-radius-md: 1.5rem;
+  --wg-radius-lg: 2rem;
+  --wg-radius-pill: 999px;
+  --wg-shadow-card: 0 16px 48px rgb(29 30 40 / 6%);
+  --wg-shadow-float: 0 24px 64px rgb(29 30 40 / 12%);
+  --wg-motion-fast: 160ms;
+  --wg-motion-normal: 240ms;
+  --wg-motion-ease: cubic-bezier(.2,.7,.3,1);
+}

@@ -98,7 +98,7 @@ for name in PAGES:
         if el.tag=='meta' and el.get('property')=='og:locale':el.set('content','en_US')
     if name=='index.html':
         for signature in doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," hero-signature ")]'):signature.text='Thoughtfully made. Seamlessly connected.'
-        for selector,markup in [('#hero-title','Care, connected by AI.<br><em>For better everyday living.</em>'),('#brand-title','Better care begins<br>with <em>understanding people.</em>')]:
+        for selector,markup in [('#hero-title','Care feels easier.<br>Everyday life, closer.'),('#brand-title','Small challenges in care.<br>Thoughtful ways forward.')]:
             matches=doc.xpath('//*[@id="'+selector[1:]+'"]')
             if matches:
                 el=matches[0]

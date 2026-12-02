@@ -9,7 +9,7 @@ This is an independent, public **static preview** of the WELLGOING V7 website. I
 - Deploy and review the generated `.vercel.app` URL.
 
 ## Preview-only limits
-- This static preview includes nine content pages and a privacy draft, plus premium imagery, motion and responsive UI.
+- This static preview includes nine content pages and a privacy draft, with shared design-system components, product imagery and responsive UI.
 - The inquiry form uses **mailto:**, does **not** save submissions in a database.
 - Admin login, content publishing, uploaded media management and inquiry DB are **not** deployed in this static preview.
 - Real administrator/API operations need an adapted serverless backend, external PostgreSQL and object storage; do not use the previous SQLite / persistent-volume FastAPI server directly on Vercel Functions.
@@ -29,4 +29,14 @@ No passwords, .env, databases or user submissions are included. This repository 
 - Shared images and styles stay at the root. English copy, form labels, email drafts, product dialogs, gallery descriptions and sharing messages are localized.
 - To update: edit the Korean HTML/content and translation dictionaries `_build/i18n/en.json` and `js-en.json`, then run `python _build/i18n/generate.py` and `python _build/i18n/check.py` (Python 3 + lxml; Node.js for syntax checks). Commit the generated `en/` files; deployment requires no build step.
 - The generator fails for untranslated Korean copy. Do not hand-edit generated English files. Language-specific canonical/alternate links use the existing Vercel origin; update the generator origin along with site metadata when the production domain changes.
-- Verified at desktop, 900px tablet, and 390px / 320px mobile widths, including menu language changes, product dialog/gallery, AI steps and inquiry type preservation. Existing mailto-only inquiry handling and preview indexing headers are retained.
+
+## Design System 1.0
+
+The website now uses the AI CARE visual language across Korean and English pages. Open `/design-system/` for the live component guide and read [the design system documentation](design-system/README.md) for reuse and maintenance.
+
+- `design-system/tokens.json` → generated `tokens.css`: shared design values.
+- `design-system/components.css` + `components.js`: reusable visual elements and accessible interactions.
+- `website.css`: site-specific responsive layouts. Old style files remain as historical references but are not loaded by page HTML.
+- `_build/layout/header.html` and `footer.html`: shared navigation. Run `python _build/layout/sync.py` after editing them, then regenerate translations.
+- `python _build/design-system/build.py` regenerates tokens. `python _build/design-system/check.py` checks tokens, links, component IDs, styles and AI destinations.
+- Existing mailto-only inquiries, AI service redirects and preview indexing headers are retained.
