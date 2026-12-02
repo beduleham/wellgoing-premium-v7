@@ -56,3 +56,11 @@ The website now uses the AI CARE visual language across Korean and English pages
 - No partner list or company certification entries are published until supporting materials are supplied.
 - Store links use the client-supplied `https://smartstore.naver.com/wellgoing`; an individual product purchase URL is still unavailable.
 - Run layout sync, English generation and both existing validation scripts after edits. The browser-reviewed pages include desktop Korean/English, mobile-width layouts, navigation, language switching and both press dialogs.
+
+## Editorial polish · December 2026
+- Utility pages now use compact headings and a single reading column. Contact retains its mailto-only behavior with one delivery notice beside the action.
+- Top-level home-return text links are removed; product detail pages use consistent breadcrumb navigation.
+- Supplied people, hands, water, forest and leaf photos have responsive WebP variants in `assets/editorial/`. Nature photos are decorative, not ingredient evidence; person photos are not testimonials.
+- Product documents have first-page previews, and media cards use compact edition links. Original PDFs and press pages remain accessible.
+- External-link text remains available to assistive technology, with a small visual window icon. Brand section navigation reflects reading position.
+- Shared typography, spacing, card corners and secondary actions are refined in tokens and `refinements.css`; changes are included in generated English pages.
