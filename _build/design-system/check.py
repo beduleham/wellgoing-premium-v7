@@ -42,7 +42,7 @@ for page in pages:
             if target.exists() and url.fragment and target.suffix=='.html':
                 require(html.parse(str(target)).xpath('//*[@id=$id]',id=unquote(url.fragment)),f'{page.name}: missing fragment {ref}')
         if el.tag=='a' and el.get('href')=='https://app.wellgoing.kr/':
-            ai_count+=1;require(el.get('target') in (None,'_self'),f'{page.name}: AI opens new tab')
+            ai_count+=1;require(el.get('target')=='_blank',f'{page.name}: AI must open a new tab');require({'noopener','noreferrer'}.issubset(set(el.get('rel','').split())),f'{page.name}: missing safe external link rel')
     if page.parent in (ROOT,ROOT/'en'):
         require(doc.xpath('//header//a[@href="https://app.wellgoing.kr/"]'),f'{page.name}: AI navigation missing')
 for css in [ROOT/'website.css',ROOT/'design-system/components.css',ROOT/'design-system/guide.css']:
