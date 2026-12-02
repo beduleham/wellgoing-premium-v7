@@ -7,7 +7,7 @@ for page in ROOT.glob('*.html'):
     body=doc.find('body')
     for el in body.xpath('./header|./footer'):body.remove(el)
     header=html.fragment_fromstring((ROOT/'_build/layout/header.html').read_text())
-    current={'body-shield.html':'products','dent-shield.html':'products','credentials.html':'brand'}.get(page.name,page.stem)
+    current={'body-shield.html':'products','dent-shield.html':'products','credentials.html':'products','partnership.html':'brand'}.get(page.name,page.stem)
     for link in header.xpath('.//a[@data-nav=$current]',current=current):link.set('aria-current','page')
     body.insert(0,header)
     body.append(html.fragment_fromstring((ROOT/'_build/layout/footer.html').read_text()))

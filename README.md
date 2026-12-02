@@ -47,3 +47,12 @@ The website now uses the AI CARE visual language across Korean and English pages
 - `inquiry.js` handles validated context presets and localized email drafts/copying. `/api/inquiry` is **disabled by default**: no mail service is currently configured. It does not report receipt for email drafts. See `_build/inquiry/README.md` before enabling server delivery.
 - Current Naver Smart Store home link is retained; a verified individual product URL has not been supplied.
 - Search indexing stays disabled until the company confirms its production domain and launch. Privacy retention/controller/vendor details also need operational confirmation before launch.
+
+## Brand / service / product separation · December 2026
+- Main navigation groups content into BRAND, AI Care Note (the existing external service), PRODUCTS and Contact. Product documentation now belongs to PRODUCTS.
+- The home page contains one brand scene, one AI service introduction and one product image. Product detail imagery stays in the product area.
+- BRAND contains company information, partnership guidance and the supplied Buyers Guide Spanish/Chinese features. Source pages open in accessible native dialogs, with a no-JavaScript anchor fallback. These are media features, not certifications or proof of institutional partnership.
+- New supplied Dent Shield visuals are used in the catalog and detail page. Development status remains unchanged; imagery does not establish final specifications or availability.
+- No partner list or company certification entries are published until supporting materials are supplied.
+- Store links use the client-supplied `https://smartstore.naver.com/wellgoing`; an individual product purchase URL is still unavailable.
+- Run layout sync, English generation and both existing validation scripts after edits. The browser-reviewed pages include desktop Korean/English, mobile-width layouts, navigation, language switching and both press dialogs.

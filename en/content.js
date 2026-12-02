@@ -22,7 +22,7 @@ window.WELLGOING_CONTENT = {
       specs: [['Pack','One individually wrapped sheet'], ['Sheet size','30 × 30 cm'], ['Essence','45 mL'], ['Key ingredients','Hinoki water · Panthenol · 5 ceramides'],['Country of origin','Republic of Korea']],
       note: 'Please check the actual product packaging for full ingredients, precautions and current labeling information.',
       action: 'Visit Naver Smart Store ↗',
-      href: 'https://smartstore.naver.com/sobisense'
+      href: 'https://smartstore.naver.com/wellgoing'
     },
     dent: {
       kicker: '02 / ORAL CARE · COMING SOON',

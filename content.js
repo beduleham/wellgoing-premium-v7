@@ -22,7 +22,7 @@ window.WELLGOING_CONTENT = {
       specs: [['제품 구성','1매 개별 포장'], ['시트 크기','30 × 30 cm'], ['에센스','45 mL'], ['주요 성분','편백수 · 판테놀 · 5종 세라마이드'],['제조국','대한민국']],
       note: '상세 성분, 사용상 주의사항 및 최신 표시정보는 실제 제품 패키지를 확인해 주세요.',
       action: '네이버 스마트스토어 방문 ↗',
-      href: 'https://smartstore.naver.com/sobisense'
+      href: 'https://smartstore.naver.com/wellgoing'
     },
     dent: {
       kicker: '02 / ORAL CARE · COMING SOON',
