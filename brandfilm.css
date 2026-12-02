@@ -1,0 +1,18 @@
+/* Product film: a single, uncropped frame with quiet, accessible controls. */
+.brandfilm { margin: 2.5rem 0 3.5rem; }
+.brandfilm-heading { text-align: center; margin: 0 auto 1.75rem; }
+.brandfilm-heading h2, .brandfilm-heading h3 { margin: .75rem 0 0; font-size: clamp(1.5rem, 3vw, 2.25rem); line-height: 1.45; }
+.brandfilm-stage { overflow: hidden; border-radius: var(--wg-radius-md, 1rem); background: #e9e6df; }
+.brandfilm video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
+.brandfilm-controls { display: flex; justify-content: center; flex-wrap: wrap; gap: .625rem; padding-top: 1rem; }
+.brandfilm-controls[hidden], .brandfilm-error[hidden] { display: none; }
+.brandfilm-controls button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .625rem 1.25rem; border: 1px solid var(--wg-color-line, #ddd); border-radius: 999px; background: var(--wg-color-white, #fff); color: var(--wg-color-ink, #222); font: inherit; font-size: .875rem; cursor: pointer; }
+.brandfilm-controls button:hover { background: var(--wg-color-surface, #f7f8fa); }
+.brandfilm-controls button:focus-visible { outline: 2px solid var(--wg-color-focus, #777aff); outline-offset: 4px; }
+.brandfilm-error { text-align: center; font-size: .875rem; margin-top: 1rem; }
+.brandfilm-section { padding: var(--wg-section-space) 0 0; }
+.brandfilm-section .brandfilm { margin-top: 0; }
+@media (max-width: 600px) {
+  .brandfilm { margin: 2rem 0 2.5rem; }
+  .brandfilm-stage { border-radius: .75rem; }
+}
