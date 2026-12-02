@@ -21,5 +21,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/ai-care.html",
+      "destination": "https://app.wellgoing.kr/",
+      "permanent": false
+    },
+    {
+      "source": "/ai-care",
+      "destination": "https://app.wellgoing.kr/",
+      "permanent": false
+    }
   ]
 }
