@@ -9,12 +9,50 @@
      el.textContent=raw;el.style.whiteSpace='pre-line';
    }
  });
- // Mobile menu
+ // Mobile navigation has one owner so close/focus behavior is identical on every page.
  const toggle=$('#navToggle'),mobile=$('#mobileNav');
- function navClose(){if(!toggle||!mobile)return;toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','메뉴 열기');mobile.hidden=true;document.body.classList.remove('menu-open');}
- if(toggle&&mobile){toggle.addEventListener('click',()=>{
-   const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'메뉴 닫기':'메뉴 열기');mobile.hidden=!open;document.body.classList.toggle('menu-open',open);
- });$$('a',mobile).forEach(a=>a.addEventListener('click',navClose));document.addEventListener('keydown',e=>{if(e.key==='Escape')navClose()});}
+ if(toggle&&mobile){
+   const links=()=>$$('a[href]',mobile);
+   function navClose(refocus=false){
+     mobile.hidden=true;
+     toggle.setAttribute('aria-expanded','false');
+     toggle.setAttribute('aria-label','메뉴 열기');
+     document.body.classList.remove('menu-open');
+     if(refocus)toggle.focus();
+   }
+   function navOpen(){
+     mobile.hidden=false;
+     mobile.scrollTop=0;
+     toggle.setAttribute('aria-expanded','true');
+     toggle.setAttribute('aria-label','메뉴 닫기');
+     document.body.classList.add('menu-open');
+     links()[0]?.focus();
+   }
+   toggle.addEventListener('click',()=>mobile.hidden?navOpen():navClose(true));
+   links().forEach(link=>link.addEventListener('click',()=>navClose(true)));
+   document.addEventListener('pointerdown',event=>{
+     if(!mobile.hidden&&!mobile.contains(event.target)&&!toggle.contains(event.target))navClose();
+   });
+   document.addEventListener('keydown',event=>{
+     if(event.key==='Escape'&&!mobile.hidden){event.preventDefault();navClose(true);}
+   });
+   function keepMenuFocus(event){
+     if(event.key!=='Tab'||mobile.hidden)return;
+     const items=links();if(!items.length)return;
+     const active=document.activeElement,first=items[0],last=items[items.length-1];
+     if(active===toggle){event.preventDefault();(event.shiftKey?last:first).focus();}
+     else if((event.shiftKey&&active===first)||(!event.shiftKey&&active===last)){event.preventDefault();toggle.focus();}
+   }
+   mobile.addEventListener('keydown',keepMenuFocus);
+   toggle.addEventListener('keydown',keepMenuFocus);
+   window.addEventListener('resize',()=>{
+     if(innerWidth>850&&!mobile.hidden){
+       const focusWasInside=mobile.contains(document.activeElement)||document.activeElement===toggle;
+       navClose();
+       if(focusWasInside)($('.desktop-nav a[aria-current="page"]')||$('.desktop-nav a')||$('.logo'))?.focus();
+     }
+   },{passive:true});
+ }
  // Scroll appearance
  if('IntersectionObserver' in window){let obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in-view');obs.unobserve(e.target)}})},{threshold:.11,rootMargin:'0px 0px 30px 0px'});$$('.appear').forEach(el=>obs.observe(el));}
  else $$('.appear').forEach(el=>el.classList.add('in-view'));

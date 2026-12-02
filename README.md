@@ -9,7 +9,7 @@ This is an independent, public **static preview** of the WELLGOING V7 website. I
 - Deploy and review the generated `.vercel.app` URL.
 
 ## Preview-only limits
-- This static preview includes nine content pages and a privacy draft, with shared design-system components, product imagery and responsive UI.
+- This static preview includes 11 Korean routes and 11 generated English routes, with shared design-system components, product imagery and responsive UI.
 - The inquiry form uses **mailto:**, does **not** save submissions in a database.
 - Admin login, content publishing, uploaded media management and inquiry DB are **not** deployed in this static preview.
 - Real administrator/API operations need an adapted serverless backend, external PostgreSQL and object storage; do not use the previous SQLite / persistent-volume FastAPI server directly on Vercel Functions.
@@ -36,7 +36,14 @@ The website now uses the AI CARE visual language across Korean and English pages
 
 - `design-system/tokens.json` → generated `tokens.css`: shared design values.
 - `design-system/components.css` + `components.js`: reusable visual elements and accessible interactions.
-- `website.css`: site-specific responsive layouts. Old style files remain as historical references but are not loaded by page HTML.
+- `website.css` + `refinements.css`: site-specific responsive layouts. Old style files remain as historical references but are not loaded by page HTML.
 - `_build/layout/header.html` and `footer.html`: shared navigation. Run `python _build/layout/sync.py` after editing them, then regenerate translations.
 - `python _build/design-system/build.py` regenerates tokens. `python _build/design-system/check.py` checks tokens, links, component IDs, styles and AI destinations.
 - Existing mailto-only inquiries, AI service redirects and preview indexing headers are retained.
+
+## Design / inquiry refinements · 2026-12-02
+- Product pages prioritize the available Body Shield; Dent Shield is clearly marked as in development.
+- `assets/documents/` contains readable compressed copies of supplied print brochures and packaging. These are not original certificates or test reports.
+- `inquiry.js` handles validated context presets and localized email drafts/copying. `/api/inquiry` is **disabled by default**: no mail service is currently configured. It does not report receipt for email drafts. See `_build/inquiry/README.md` before enabling server delivery.
+- Current Naver Smart Store home link is retained; a verified individual product URL has not been supplied.
+- Search indexing stays disabled until the company confirms its production domain and launch. Privacy retention/controller/vendor details also need operational confirmation before launch.

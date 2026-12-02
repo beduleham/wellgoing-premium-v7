@@ -20,9 +20,6 @@
    if(primaryThumb && imagePatch.body && /^assets\/uploads\/[a-f0-9]{32}\.webp$/.test(imagePatch.body)){ primaryThumb.dataset.galleryImage=imagePatch.body; delete primaryThumb.dataset.gallerySrcset; const img=primaryThumb.querySelector('img');if(img){img.removeAttribute('srcset');img.src=imagePatch.body;} }
    const pic=document.querySelector('#body-gallery-image');
    document.querySelectorAll('[data-gallery-image]').forEach(b=>b.addEventListener('click',()=>{if(pic){pic.removeAttribute('srcset');pic.src=b.dataset.galleryImage; if(b.dataset.gallerySrcset)pic.srcset=b.dataset.gallerySrcset; if(b.dataset.galleryWidth)pic.width=Number(b.dataset.galleryWidth); if(b.dataset.galleryHeight)pic.height=Number(b.dataset.galleryHeight); pic.alt=b.dataset.galleryAlt||'';}document.querySelectorAll('.gallery-thumb').forEach(e=>e.classList.toggle('active',e===b))}));
-   const form=document.querySelector('#inquiryForm');if(form && !window.WELLGOING_INQUIRY_API){
-     const preset=new URLSearchParams(location.search).get('type');if(preset && form.elements.type.querySelector('option[value="'+preset.replace(/[^a-z]/g,'')+'"]'))form.elements.type.value=preset;
-     form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const kinds={product:'제품 문의',institution:'기관 공급',ai:'AI 케어',global:'해외 유통',partnership:'사업 제휴'};const tag=kinds[d.get('type')]||'기타 문의';const subject='[웰고잉] '+tag+' / '+d.get('name');const body=['문의 유형: '+tag,'성함: '+d.get('name'),'기관: '+(d.get('org')||'-'),'이메일: '+d.get('email'),'연락처: '+(d.get('phone')||'-'),'','문의 내용:',d.get('message')].join('\n');location.href='mailto:wellgoing@wellgoing.kr?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);document.querySelector('#formFeedback').textContent='이메일 앱이 열리면 직접 보내기를 눌러주세요. 이 페이지는 문의 내용을 저장하거나 자동 발송하지 않습니다. 이메일 작성 화면이 열리지 않으면 wellgoing@wellgoing.kr로 직접 발송해 주세요.'})
-   }
+
  })
 })();

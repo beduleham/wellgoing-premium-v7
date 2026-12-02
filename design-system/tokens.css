@@ -44,4 +44,5 @@
   --wg-motion-fast: 160ms;
   --wg-motion-normal: 240ms;
   --wg-motion-ease: cubic-bezier(.2,.7,.3,1);
+  --wg-color-input-border: #858b9a;
 }

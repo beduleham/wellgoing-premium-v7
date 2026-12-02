@@ -20,9 +20,6 @@
    if(primaryThumb && imagePatch.body && /^assets\/uploads\/[a-f0-9]{32}\.webp$/.test(imagePatch.body)){ primaryThumb.dataset.galleryImage=imagePatch.body; delete primaryThumb.dataset.gallerySrcset; const img=primaryThumb.querySelector('img');if(img){img.removeAttribute('srcset');img.src=imagePatch.body;} }
    const pic=document.querySelector('#body-gallery-image');
    document.querySelectorAll('[data-gallery-image]').forEach(b=>b.addEventListener('click',()=>{if(pic){pic.removeAttribute('srcset');pic.src=b.dataset.galleryImage; if(b.dataset.gallerySrcset)pic.srcset=b.dataset.gallerySrcset; if(b.dataset.galleryWidth)pic.width=Number(b.dataset.galleryWidth); if(b.dataset.galleryHeight)pic.height=Number(b.dataset.galleryHeight); pic.alt=b.dataset.galleryAlt||'';}document.querySelectorAll('.gallery-thumb').forEach(e=>e.classList.toggle('active',e===b))}));
-   const form=document.querySelector('#inquiryForm');if(form && !window.WELLGOING_INQUIRY_API){
-     const preset=new URLSearchParams(location.search).get('type');if(preset && form.elements.type.querySelector('option[value="'+preset.replace(/[^a-z]/g,'')+'"]'))form.elements.type.value=preset;
-     form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const kinds={product:'Product inquiry',institution:'Institutional supply',ai:'AI care',global:'International distribution',partnership:'Business partnership'};const tag=kinds[d.get('type')]||'Other inquiry';const subject='[WELLGOING] '+tag+' / '+d.get('name');const body=['Inquiry type: '+tag,'Name: '+d.get('name'),'Organization: '+(d.get('org')||'-'),'Email: '+d.get('email'),'Phone: '+(d.get('phone')||'-'),'','Message:',d.get('message')].join('\n');location.href='mailto:wellgoing@wellgoing.kr'+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);document.querySelector('#formFeedback').textContent='When your email application opens, press Send yourself. This page does not store or automatically send inquiries. If the email window does not open, email wellgoing@wellgoing.kr directly.'})
-   }
+
  })
 })();

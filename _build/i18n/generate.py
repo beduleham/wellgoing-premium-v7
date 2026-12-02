@@ -11,6 +11,8 @@ COPY = json.loads((HERE / 'en.json').read_text())
 JS_COPY = json.loads((HERE / 'js-en.json').read_text())
 ORIGIN = 'https://wellgoing-premium-v7.vercel.app'
 PAGES = sorted(p.name for p in ROOT.glob('*.html'))
+# These scripts choose their own locale and are shared, not rewritten as JS literals.
+SHARED_SCRIPTS = ['inquiry.js']
 SCRIPTS = ['content.js', 'content-bridge.js', 'script.js', 'usability-v8.js', 'social-share.js', 'polish-v6.js', 'published-overrides.js']
 KOREAN = re.compile('[가-힣]')
 LITERAL = re.compile(r'''(['"])((?:\\.|(?!\1)[^\\])*?)\1''')
@@ -39,7 +41,7 @@ def mailto(url):
     if parts.scheme!='mailto':return url
     labels={'AI 케어 협력':'AI care collaboration','웰고잉':'WELLGOING','덴트쉴드 문의':'Dent Shield inquiry','제품 문의':'Product inquiry','기관 공급 문의':'Institutional supply inquiry','AI 케어 문의':'AI care inquiry','해외 제휴 문의':'International partnership inquiry','사업 제휴 문의':'Business partnership inquiry','해외 유통 문의':'International distribution inquiry'}
     pairs=[]
-    for key,value in parse_qsl(parts.query):
+    for key,value in parse_qsl(parts.query, keep_blank_values=True):
         for ko,en in sorted(labels.items(),key=lambda p:-len(p[0])):value=value.replace(ko,en)
         if KOREAN.search(value):missing.add('MAILTO: '+value)
         pairs.append((key,value))
@@ -52,6 +54,7 @@ def local_url(value):
     path=parts.path.lstrip('/')
     if path.startswith('en/'):return value
     if path in PAGES or path=='':path=route(path or 'index.html','en')
+    elif path in SHARED_SCRIPTS:path='/'+path
     elif path in SCRIPTS:path='/en/'+path
     else:path='/'+path
     return urlunsplit(('', '', path, parts.query, parts.fragment))

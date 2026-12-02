@@ -1,0 +1,2 @@
+/* Shared, locale-aware indication of links that open a new tab. */
+(()=>{const note=document.documentElement.lang==='en'?'Opens in a new tab':'새 탭에서 열림';document.querySelectorAll('a[target="_blank"]').forEach(link=>{link.rel='noopener noreferrer';link.title=note;if(link.querySelector('.external-context'))return;const span=document.createElement('span');span.className='external-context';span.textContent=' ('+note+')';link.append(span);});})();

@@ -93,3 +93,12 @@ Python3 + lxml, JavaScript 문법 확인용 Node가 필요합니다. 생성된 C
 ## 버전 관리
 
 현재는 독립 npm 패키지나 Figma 라이브러리가 아니라 Git 저장소에서 관리하는 코드 기반 시스템입니다. `tokens.json` 버전과 CHANGELOG를 함께 갱신합니다. 작은 수정은 patch, 호환 가능한 요소 추가는 minor, 기존 클래스·토큰 삭제나 동작 변경은 major로 올립니다. 다른 서비스로 확장할 때는 해당 서비스에서 이 폴더를 도입하고 기존 요소를 단계적으로 치환해야 합니다. 운영 주체와 배포 주기가 분리되면 별도 공통 패키지로 이전합니다.
+
+## Audit refinements
+
+- Form controls use `--wg-color-input-border` for visible boundaries; decorative dividers keep `--wg-color-line`.
+- Required/optional labels remain visible at 14px or larger. Inline errors use `aria-invalid` and linked descriptions.
+- Mobile navigation scrolls within short viewports; Escape closes it and restores focus to the toggle.
+- The smaller `assets/wellgoing-logo-web.png` is a scaled derivative; the original is retained.
+- `site-enhancements.js` adds localized new-tab descriptions. Include it on website pages.
+- Website spacing and inquiry state refinements live in `/refinements.css`.
