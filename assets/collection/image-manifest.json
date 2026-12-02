@@ -1,0 +1,312 @@
+[
+  {
+    "id": "01",
+    "source": "17-01.webp",
+    "slug": "body-hero",
+    "role": "home-hero",
+    "alt": "그린 배경과 수면 위의 비채 바디쉴드 파우치",
+    "originalWidth": 1122,
+    "originalHeight": 1402,
+    "variants": [
+      {
+        "src": "assets/collection/body-hero-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 23746
+      },
+      {
+        "src": "assets/collection/body-hero-768.webp",
+        "width": 768,
+        "height": 960,
+        "bytes": 51768
+      },
+      {
+        "src": "assets/collection/body-hero-1122.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 62526
+      }
+    ],
+    "src": "assets/collection/body-hero-1122.webp",
+    "srcset": "assets/collection/body-hero-480.webp 480w, assets/collection/body-hero-768.webp 768w, assets/collection/body-hero-1122.webp 1122w"
+  },
+  {
+    "id": "02",
+    "source": "18-02.webp",
+    "slug": "body-product",
+    "role": "product-hero",
+    "alt": "베이지 스톤 위의 비채 바디쉴드",
+    "originalWidth": 1122,
+    "originalHeight": 1402,
+    "variants": [
+      {
+        "src": "assets/collection/body-product-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 30740
+      },
+      {
+        "src": "assets/collection/body-product-768.webp",
+        "width": 768,
+        "height": 960,
+        "bytes": 69806
+      },
+      {
+        "src": "assets/collection/body-product-1122.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 81986
+      }
+    ],
+    "src": "assets/collection/body-product-1122.webp",
+    "srcset": "assets/collection/body-product-480.webp 480w, assets/collection/body-product-768.webp 768w, assets/collection/body-product-1122.webp 1122w"
+  },
+  {
+    "id": "03",
+    "source": "19-03.webp",
+    "slug": "fabric-texture",
+    "role": "fabric",
+    "alt": "엠보 원단 표면 확대",
+    "originalWidth": 1122,
+    "originalHeight": 1402,
+    "variants": [
+      {
+        "src": "assets/collection/fabric-texture-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 15948
+      },
+      {
+        "src": "assets/collection/fabric-texture-768.webp",
+        "width": 768,
+        "height": 960,
+        "bytes": 30740
+      },
+      {
+        "src": "assets/collection/fabric-texture-1122.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 33966
+      }
+    ],
+    "src": "assets/collection/fabric-texture-1122.webp",
+    "srcset": "assets/collection/fabric-texture-480.webp 480w, assets/collection/fabric-texture-768.webp 768w, assets/collection/fabric-texture-1122.webp 1122w"
+  },
+  {
+    "id": "04",
+    "source": "20-04.webp",
+    "slug": "body-kit",
+    "role": "product-kit",
+    "alt": "비채 바디쉴드 파우치와 펼친 시트",
+    "originalWidth": 1122,
+    "originalHeight": 1402,
+    "variants": [
+      {
+        "src": "assets/collection/body-kit-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 36008
+      },
+      {
+        "src": "assets/collection/body-kit-768.webp",
+        "width": 768,
+        "height": 960,
+        "bytes": 87510
+      },
+      {
+        "src": "assets/collection/body-kit-1122.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 103612
+      }
+    ],
+    "src": "assets/collection/body-kit-1122.webp",
+    "srcset": "assets/collection/body-kit-480.webp 480w, assets/collection/body-kit-768.webp 768w, assets/collection/body-kit-1122.webp 1122w"
+  },
+  {
+    "id": "05",
+    "source": "21-05.webp",
+    "slug": "fabric-essence",
+    "role": "essence",
+    "alt": "물방울이 맺힌 엠보 원단",
+    "originalWidth": 1122,
+    "originalHeight": 1402,
+    "variants": [
+      {
+        "src": "assets/collection/fabric-essence-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 16850
+      },
+      {
+        "src": "assets/collection/fabric-essence-768.webp",
+        "width": 768,
+        "height": 960,
+        "bytes": 33894
+      },
+      {
+        "src": "assets/collection/fabric-essence-1122.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 37362
+      }
+    ],
+    "src": "assets/collection/fabric-essence-1122.webp",
+    "srcset": "assets/collection/fabric-essence-480.webp 480w, assets/collection/fabric-essence-768.webp 768w, assets/collection/fabric-essence-1122.webp 1122w"
+  },
+  {
+    "id": "06",
+    "source": "22-06.webp",
+    "slug": "body-lifestyle",
+    "role": "lifestyle",
+    "alt": "욕실에 놓인 비채 바디쉴드 파우치",
+    "originalWidth": 1122,
+    "originalHeight": 1402,
+    "variants": [
+      {
+        "src": "assets/collection/body-lifestyle-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 29118
+      },
+      {
+        "src": "assets/collection/body-lifestyle-768.webp",
+        "width": 768,
+        "height": 960,
+        "bytes": 56064
+      },
+      {
+        "src": "assets/collection/body-lifestyle-1122.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 65374
+      }
+    ],
+    "src": "assets/collection/body-lifestyle-1122.webp",
+    "srcset": "assets/collection/body-lifestyle-480.webp 480w, assets/collection/body-lifestyle-768.webp 768w, assets/collection/body-lifestyle-1122.webp 1122w"
+  },
+  {
+    "id": "07",
+    "source": "23-07.png",
+    "slug": "quality-materials",
+    "role": "quality",
+    "alt": "원단과 측정 도구 연출 이미지",
+    "originalWidth": 2432,
+    "originalHeight": 1824,
+    "variants": [
+      {
+        "src": "assets/collection/quality-materials-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 19786
+      },
+      {
+        "src": "assets/collection/quality-materials-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 33522
+      },
+      {
+        "src": "assets/collection/quality-materials-1440.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 59272
+      }
+    ],
+    "src": "assets/collection/quality-materials-1440.webp",
+    "srcset": "assets/collection/quality-materials-640.webp 640w, assets/collection/quality-materials-960.webp 960w, assets/collection/quality-materials-1440.webp 1440w"
+  },
+  {
+    "id": "08",
+    "source": "24-08.png",
+    "slug": "hinoki-ingredient",
+    "role": "ingredients",
+    "alt": "편백 가지와 투명한 액체 연출 이미지",
+    "originalWidth": 2432,
+    "originalHeight": 1824,
+    "variants": [
+      {
+        "src": "assets/collection/hinoki-ingredient-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 41102
+      },
+      {
+        "src": "assets/collection/hinoki-ingredient-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 72962
+      },
+      {
+        "src": "assets/collection/hinoki-ingredient-1440.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 125172
+      }
+    ],
+    "src": "assets/collection/hinoki-ingredient-1440.webp",
+    "srcset": "assets/collection/hinoki-ingredient-640.webp 640w, assets/collection/hinoki-ingredient-960.webp 960w, assets/collection/hinoki-ingredient-1440.webp 1440w"
+  },
+  {
+    "id": "09",
+    "source": "25-09.png",
+    "slug": "brand-living",
+    "role": "brand",
+    "alt": "햇살이 들어오는 편안한 실내 공간",
+    "originalWidth": 2432,
+    "originalHeight": 1824,
+    "variants": [
+      {
+        "src": "assets/collection/brand-living-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 30508
+      },
+      {
+        "src": "assets/collection/brand-living-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 60876
+      },
+      {
+        "src": "assets/collection/brand-living-1440.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 115840
+      }
+    ],
+    "src": "assets/collection/brand-living-1440.webp",
+    "srcset": "assets/collection/brand-living-640.webp 640w, assets/collection/brand-living-960.webp 960w, assets/collection/brand-living-1440.webp 1440w"
+  },
+  {
+    "id": "10",
+    "source": "26-10.webp",
+    "slug": "body-how-to-use",
+    "role": "how-to-use",
+    "alt": "시트로 팔을 부드럽게 닦는 사용 장면",
+    "originalWidth": 1448,
+    "originalHeight": 1086,
+    "variants": [
+      {
+        "src": "assets/collection/body-how-to-use-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 21098
+      },
+      {
+        "src": "assets/collection/body-how-to-use-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 39898
+      },
+      {
+        "src": "assets/collection/body-how-to-use-1440.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 77472
+      }
+    ],
+    "src": "assets/collection/body-how-to-use-1440.webp",
+    "srcset": "assets/collection/body-how-to-use-640.webp 640w, assets/collection/body-how-to-use-960.webp 960w, assets/collection/body-how-to-use-1440.webp 1440w"
+  }
+]
