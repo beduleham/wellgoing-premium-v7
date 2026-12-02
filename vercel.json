@@ -32,6 +32,16 @@
       "source": "/ai-care",
       "destination": "https://app.wellgoing.kr/",
       "permanent": false
+    },
+    {
+      "source": "/en/ai-care.html",
+      "destination": "https://app.wellgoing.kr/",
+      "permanent": false
+    },
+    {
+      "source": "/en/ai-care",
+      "destination": "https://app.wellgoing.kr/",
+      "permanent": false
     }
   ]
 }
