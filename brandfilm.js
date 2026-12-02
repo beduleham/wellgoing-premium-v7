@@ -15,27 +15,6 @@
     let manualPause = false;
     let finished = false;
     let pending = false;
-    const mobile = matchMedia('(max-width: 600px)');
-    const desktopSrc = video.getAttribute('src');
-    const desktopPoster = video.getAttribute('poster');
-    const selectFormat = () => {
-      if (!video.dataset.mobileSrc) return;
-      const portrait = mobile.matches;
-      const next = portrait ? video.dataset.mobileSrc : desktopSrc;
-      figure.toggleAttribute('data-portrait', portrait);
-      if (video.getAttribute('src') === next) return;
-      const position = video.currentTime;
-      video.pause();
-      video.src = next;
-      video.poster = portrait ? video.dataset.mobilePoster : desktopPoster;
-      video.width = portrait ? 720 : 1920;
-      video.height = portrait ? 1280 : 1080;
-      figure.querySelectorAll('[data-film-download]').forEach(link => { link.href = next; });
-      video.addEventListener('loadedmetadata', () => {
-        video.currentTime = Math.min(position, Math.max(0, video.duration - .1));
-      }, { once: true });
-    };
-    selectFormat();
     video.muted = true;
     video.controls = false;
     controls.hidden = false;
@@ -46,10 +25,7 @@
     const start = async () => {
       if (pending) return;
       pending = true;
-      try {
-        await video.play();
-        if (document.hidden || !visible) video.pause();
-      } catch (_) { /* Keep the poster and manual play available. */ }
+      try { await video.play(); } catch (_) { /* Keep the poster and manual play available. */ }
       finally { pending = false; render(); }
     };
     const auto = () => {
@@ -71,13 +47,12 @@
     video.addEventListener('error', () => { error.hidden = false; });
     document.addEventListener('visibilitychange', auto);
     reducedMotion.addEventListener('change', () => { if (reducedMotion.matches) video.pause(); else auto(); });
-    if (video.dataset.mobileSrc) mobile.addEventListener('change', () => { selectFormat(); auto(); });
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(entries => {
         visible = entries[0].isIntersecting && entries[0].intersectionRatio >= .25;
         auto();
       }, { threshold: [0, .25] }).observe(video);
-    } else { visible = true; }
+    }
     render();
   });
 })();
