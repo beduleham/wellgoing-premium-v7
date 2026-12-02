@@ -11,3 +11,5 @@ The original generated PNG is retained outside the repository; optimized WebP de
 ## Typography
 
 `wellgoing-serif.woff` is a subset of Noto Serif CJK KR Regular for the homepage's Korean copy and Latin characters. The font is licensed under SIL Open Font License 1.1; see `FONT-LICENSE.txt`. If homepage copy changes, refresh the subset to cover newly introduced glyphs.
+
+`editorial-serif.woff` is a separate subset of the same Noto Serif CJK KR Regular font for the brand, product collection, product detail and product document pages, including their English versions. It uses the same license. Refresh this subset when headings introduce new characters.
