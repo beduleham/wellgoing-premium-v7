@@ -43,3 +43,80 @@ h2{letter-spacing:-.035em;text-wrap:balance}h3{letter-spacing:-.025em}p{word-bre
 .home-ai-service .ai-service-heading{max-width:760px;margin-inline:auto;text-align:center}.ai-service-heading>p:not(.wg-eyebrow){font-size:1.125rem;line-height:1.8;color:var(--wg-color-muted);margin:20px auto 0;max-width:640px}.ai-service-heading h2{margin-top:16px}.ai-service-screens{display:flex;justify-content:center;gap:40px;padding:40px 32px 28px;margin-top:36px;background:var(--wg-color-surface);border-radius:24px}.ai-service-screen{width:280px;min-width:0;margin:0}.ai-service-screen img{display:block;width:100%;height:auto;border-radius:24px;background:#fff}.ai-service-screen figcaption{font-size:1rem;font-weight:550;margin-top:20px;text-align:center;color:var(--wg-color-ink)}.ai-service-source{margin-top:18px;text-align:center;font-size:.875rem;color:var(--wg-color-muted)}.home-ai-service .wg-actions{justify-content:center;margin-top:24px}
 @media(max-width:850px){.ai-service-screens{gap:24px;padding:28px 24px}.ai-service-screen{width:calc((100% - 48px)/3)}.ai-service-screen img{border-radius:18px}}
 @media(max-width:600px){.ai-service-heading>p:not(.wg-eyebrow){font-size:1rem}.ai-service-screens{justify-content:flex-start;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;padding:24px 20px;border-radius:20px;margin-top:28px}.ai-service-screen{flex:0 0 244px;width:244px;scroll-snap-align:center}.ai-service-screen figcaption{margin-top:16px}.ai-service-source{font-size:.875rem;line-height:1.6}.home-ai-service .wg-actions{gap:12px 20px}}
+
+/* Home closing invitation: warm neutral canvas and botanical brand accents. */
+.page-home .home-contact-section{
+  background:#f7f5ef;
+  border-block:1px solid #e7e5dd;
+  padding-block:clamp(56px,6vw,88px);
+}
+.home-contact-section .home-contact{
+  max-width:800px;
+  margin-inline:auto;
+  padding:0;
+  border-radius:0;
+  background:transparent;
+  color:#263d34;
+  text-align:center;
+}
+.home-contact-section .home-contact>.wg-eyebrow{
+  margin:0 auto 22px;
+  color:#56665b;
+  font-size:.875rem;
+  letter-spacing:.18em;
+  font-weight:500;
+}
+.home-contact-section .home-contact>.wg-eyebrow::before{
+  content:"";
+  display:block;
+  width:32px;
+  height:1px;
+  margin:0 auto 24px;
+  background:#8b9b8a;
+}
+.home-contact-section .home-contact h2{
+  font-size:clamp(1.75rem,3.2vw,2.75rem);
+  font-weight:500;
+  line-height:1.4;
+  letter-spacing:-.045em;
+}
+.home-contact-section .home-contact>p:not(.wg-eyebrow){
+  max-width:36rem;
+  margin:20px auto 0;
+  font-size:1.0625rem;
+  line-height:1.85;
+  color:#5e675f;
+}
+.home-contact-section .wg-actions{
+  justify-content:center;
+  gap:12px;
+  margin-top:32px;
+}
+.home-contact-section .wg-button{
+  min-height:52px;
+  min-width:148px;
+  padding:13px 28px;
+  font-size:1rem;
+  background:#294638;
+  color:#fff;
+  border-color:#294638;
+}
+.home-contact-section .wg-button:hover{
+  background:#1f382c;
+  border-color:#1f382c;
+}
+.home-contact-section .wg-button--secondary{
+  background:transparent;
+  color:#294638;
+  border-color:#a4afa2;
+}
+.home-contact-section .wg-button--secondary:hover{
+  background:#e9ede4;
+  border-color:#637a64;
+}
+.home-contact-section a:focus-visible{outline-color:#526c50}
+@media(max-width:600px){
+  .home-contact-section .home-contact>p:not(.wg-eyebrow){max-width:24rem;font-size:1rem;margin-top:16px}
+  .home-contact-section .wg-actions{margin-top:28px;gap:10px}
+  .home-contact-section .wg-button{min-width:0;padding-inline:22px}
+}
