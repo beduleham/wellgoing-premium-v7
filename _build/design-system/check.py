@@ -12,6 +12,12 @@ expected='/* WELLGOING Design System '+data['version']+' — generated from toke
 require((ROOT/'design-system/tokens.css').read_text()==expected,'Generated tokens are stale')
 pages=list(ROOT.glob('*.html'))+list((ROOT/'en').glob('*.html'))+list((ROOT/'design-system').rglob('*.html'))
 ai_count=0
+# Vercel trailingSlash=false serves /design-system without a final slash.
+# Directory index pages must use absolute paths for sibling resources.
+for el in html.parse(str(ROOT/'design-system/index.html')).getroot().iter():
+    for attr in ['href','src']:
+        value=el.get(attr,'')
+        require(not value or value.startswith(('/', '#', 'https:', 'http:', 'mailto:')),f'Guide: relative URL breaks slashless route: {value}')
 for page in pages:
     doc=html.parse(str(page)); ids=doc.xpath('//@id')
     require(len(ids)==len(set(ids)),f'{page.name}: duplicate IDs')
