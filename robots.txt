@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-# Test environment remains noindex by HTTP X-Robots-Tag header.
+
+Sitemap: https://wellgoing.kr/sitemap.xml

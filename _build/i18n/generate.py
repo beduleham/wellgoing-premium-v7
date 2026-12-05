@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 COPY = json.loads((HERE / 'en.json').read_text())
 JS_COPY = json.loads((HERE / 'js-en.json').read_text())
-ORIGIN = 'https://wellgoing-premium-v7.vercel.app'
+ORIGIN = 'https://wellgoing.kr'
 PAGES = sorted(p.name for p in ROOT.glob('*.html'))
 # These scripts choose their own locale and are shared, not rewritten as JS literals.
 SHARED_SCRIPTS = ['inquiry.js']
