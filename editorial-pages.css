@@ -24,3 +24,14 @@
 
 /* Keep the complete everyday-care photograph visible at every screen size. */
 .premium-page .brand-walk-photo img{height:auto;aspect-ratio:1;object-fit:contain}
+
+/* Client evidence and partner additions inherit the existing editorial palette. */
+.partner-network-grid,.feedback-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:36px 0}
+.partner-network-link{display:flex;flex-direction:column;gap:12px;padding:28px 20px;border-top:1px solid #c7d1bf;text-decoration:none;color:#284333}
+.partner-network-link small,.partner-network-link span{color:#5b685d;font-size:.875rem}.partner-network-link strong{font-size:1.125rem;font-weight:500}.partner-network-link:hover{background:#ecefe5}.partner-network-link:focus-visible{outline:2px solid #284333;outline-offset:3px}
+.feedback-highlights article{border-top:1px solid #c7d1bf;padding:24px 0}.feedback-highlights h3{font-size:1.25rem;font-weight:500}.feedback-highlights p{color:#5b685d;line-height:1.9;margin-top:16px}
+#certificates .document-preview img{object-fit:contain;width:100%;height:100%}#certificates .document-card{align-content:start}#certificates .document-card h3{font-size:1.125rem}
+@media(max-width:850px){.partner-network-grid,.feedback-highlights{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.partner-network-grid,.feedback-highlights{grid-template-columns:1fr;gap:12px}.partner-network-link{padding:24px 8px}}
+
+.partner-network-link .external-icon{display:none}
