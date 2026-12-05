@@ -120,3 +120,6 @@ h2{letter-spacing:-.035em;text-wrap:balance}h3{letter-spacing:-.025em}p{word-bre
   .home-contact-section .wg-actions{margin-top:28px;gap:10px}
   .home-contact-section .wg-button{min-width:0;padding-inline:22px}
 }
+
+/* Company evidence: visible originals, in client-approved order. */
+.home-certificates{background:var(--wg-color-surface);scroll-margin-top:100px}.trust-certificate-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 24px}.trust-certificate{min-width:0}.trust-certificate>a:first-child{display:block;background:#fff;border:1px solid var(--wg-color-line);padding:12px}.trust-certificate img{width:100%;height:auto;aspect-ratio:600/850;object-fit:contain;display:block}.trust-certificate h3{font-size:1rem;line-height:1.6;margin:16px 0 6px}.trust-certificate .wg-text-link{font-size:.875rem}.patent-application{font-size:.875rem;line-height:1.7;color:var(--wg-color-muted);margin:18px 0;overflow-wrap:anywhere}.trust-certificate a:focus-visible{outline:2px solid var(--wg-color-text);outline-offset:4px}@media(max-width:1000px){.trust-certificate-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:700px){.trust-certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.trust-certificate>a:first-child{padding:6px}}@media(max-width:380px){.trust-certificate-grid{grid-template-columns:1fr}}

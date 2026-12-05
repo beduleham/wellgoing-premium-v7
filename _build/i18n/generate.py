@@ -52,6 +52,11 @@ def local_url(value):
     if value.startswith(('#','data:','http:','https:','//','tel:')):return value
     parts=urlsplit(value)
     path=parts.path.lstrip('/')
+    # Localize original evidence files as well as their preview images.
+    if path.startswith('assets/documents/client/'):
+        path=path.replace('skin-ko', 'skin-en')
+        for standard in ('9001', '14001', '45001'):
+            path=path.replace('iso-'+standard+'-ko', 'iso-'+standard+'-en')
     if path.startswith('en/'):return value
     if path in PAGES or path=='':path=route(path or 'index.html','en')
     elif path in SHARED_SCRIPTS:path='/'+path

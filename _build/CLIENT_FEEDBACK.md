@@ -7,3 +7,10 @@ Preserve the existing design. Source: Desktop.zip and the accompanying client co
 - News remains curated manually in brand.html; no admin upload functionality is claimed. When publishing a news item, add the actual title, source and image, update the translations, then generate English. Do not show invented publishing dates.
 - Test value 0.00 and non-irritating classification come from the supplied test confirmation, not a promise for every user. Patent scope is described as a composition patent, not proof of clinical efficacy.
 - Provided partner URLs checked via official/organization listings; public accessibility can vary.
+
+## December 2026 credentials update
+- Home #certificates shows 12 corporate/IP credentials in client order; original bundles remain available.
+- ISO 9001, 14001, 45001 have separate ko/en original pages and previews. i18n generator maps localized evidence URLs.
+- Product documents show the locale-specific skin test; legacy #certificates remains as a test/reference section with a home link.
+- Care Note application 10-2026-0217415 and Dent Shield application 10-2026-0217414 supplied by client; display as applications, not granted patents.
+- FDA/MoCRA/CPNP remains pending supporting registration/listing records. No exclusivity or approval claims added.
