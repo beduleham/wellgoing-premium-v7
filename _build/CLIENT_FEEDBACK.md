@@ -14,3 +14,7 @@ Preserve the existing design. Source: Desktop.zip and the accompanying client co
 - Product documents show the locale-specific skin test; legacy #certificates remains as a test/reference section with a home link.
 - Care Note application 10-2026-0217415 and Dent Shield application 10-2026-0217414 supplied by client; display as applications, not granted patents.
 - FDA/MoCRA/CPNP remains pending supporting registration/listing records. No exclusivity or approval claims added.
+
+## Product regulatory records provided by client
+- Reviewed supplied Cosmetic Product Listing and CPNP notification for Wellgoing Bichae Body Shield. Display only client-approved public text and identifiers: FDA product listing 53-610134-830456, CPNP 5786843.
+- Korean and English product detail/document pages show registration/notification separately from company certificates. Source PDFs/contact details are not published or linked.
