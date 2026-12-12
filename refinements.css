@@ -128,3 +128,35 @@ h2{letter-spacing:-.035em;text-wrap:balance}h3{letter-spacing:-.025em}p{word-bre
 .regulatory-status{padding-block:clamp(40px,5vw,72px);scroll-margin-top:100px}.regulatory-status h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.5;margin:12px 0 24px}.regulatory-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--wg-color-line)}.regulatory-list li{display:flex;align-items:flex-start;gap:14px;padding:18px 0;border-bottom:1px solid var(--wg-color-line)}.regulatory-list li>span{font-size:1.4rem;line-height:1.6;flex-shrink:0}.regulatory-list p{margin:0;font-size:1rem;line-height:1.8;overflow-wrap:anywhere}
 
 .product-context{padding-block:clamp(48px,6vw,88px)}.product-context .section-top{display:block}.product-context h2{max-width:960px;margin-inline:auto}.product-pack-options{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}.product-pack-options article{padding:24px;border:1px solid var(--wg-color-line);background:var(--wg-color-white)}.product-pack-options h3{font-size:1rem;margin:0 0 12px}.product-pack-options p{margin:0;color:var(--wg-color-muted)}.evidence-sources{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:20px;font-size:.8125rem}.evidence-sources a{text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}@media(max-width:700px){.product-pack-options{grid-template-columns:1fr}.product-context h2 br{display:none}}
+
+/* Shared partner directory and compact brand evidence */
+#partners,#certificates,#skin-test{scroll-margin-top:130px}
+#partners .partner-network-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px 16px;margin-top:36px}
+#partners .partner-network-link{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:12px;padding:22px 12px;border-top:1px solid var(--wg-color-line);text-decoration:none;color:var(--wg-color-text);word-break:keep-all;overflow-wrap:anywhere}
+#partners .partner-network-link small,#partners .partner-network-link span{color:var(--wg-color-muted);font-size:.875rem;line-height:1.5}
+#partners .partner-network-link strong{font-size:1.0625rem;font-weight:500;line-height:1.55}
+#partners .partner-network-link span{margin-top:auto}
+#partners .partner-network-link:is(:hover,:focus-visible){background:#ecefe5}
+#partners .external-icon{display:none}
+#partners .section-top,.document-request .section-top{display:block;text-align:center}
+#partners .section-top p:not(.eyebrow),.document-request .section-top p{margin:16px auto 0}
+#certificates.trust-certificate-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:32px 16px;text-align:center}
+#certificates .trust-certificate>a:first-child{width:75%;margin:auto;padding:5px}
+#certificates .trust-certificate h3{font-size:.94rem;word-break:keep-all;overflow-wrap:anywhere}
+.regulatory-status,.document-request,.product-proof{text-align:center}
+.regulatory-list li,.document-request .wg-actions,.product-proof .wg-actions,.wg-actions.evidence-links{justify-content:center}
+.regulatory-list p span{display:inline-block;margin-inline-start:1em}
+.wg-actions.evidence-links{padding:0 20px 36px;flex-wrap:wrap}
+#body-evidence .skin-note{font-size:.85rem;margin-top:6px}
+#body-ingredients .section-top .eyebrow,.product-detail-hero:not(.dent-detail-hero) .product-detail-copy>.eyebrow{font-size:1rem}
+@media(max-width:1050px){
+ #partners .partner-network-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #certificates.trust-certificate-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:700px){
+ #partners .partner-network-grid,#certificates.trust-certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+ #partners .partner-network-link{padding:16px 4px}
+ #certificates .trust-certificate>a:first-child{width:55%}
+ .regulatory-list p span{display:block;margin:4px 0 0}
+ .regulatory-list li{gap:8px}
+}
